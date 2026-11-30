@@ -4,7 +4,7 @@ import react from "@vitejs/plugin-react";
 // In dev, /api calls are proxied to the Node backend.
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base: '/TECHLINX-V2/',
   server: {
     port: 5173,
     proxy: {
